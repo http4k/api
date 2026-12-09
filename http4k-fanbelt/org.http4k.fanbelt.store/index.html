@@ -1,0 +1,942 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>org.http4k.fanbelt.store</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script>
+<link href="../../images/logo-icon.svg">
+<link href="../../styles/dokka.css" rel="Stylesheet"></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    http4k
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">6.68.0.0-ee
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":http4k-fanbelt/main">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":http4k-fanbelt/main" data-filter=":http4k-fanbelt/main">
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+                <a class="navigation-controls--btn navigation-controls--btn_homepage" id="homepage-link" href="https://http4k.org"></a>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    http4k
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="http4k-fanbelt::org.http4k.fanbelt.store////PointingToDeclaration//-238253360">
+  <div class="breadcrumbs"><a href="../index.html">http4k-fanbelt</a><span class="delimiter">/</span><span class="current">org.http4k.fanbelt.store</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-806753896%2FClasslikes%2F-238253360" anchor-label="Among" id="-806753896%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-among/index.html"><span><span>Among</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-806753896%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-among/index.html">Among</a><span class="token operator">&lt;</span><a href="-among/index.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>field<span class="token operator">: </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="-among/index.html">T</a><span class="token punctuation">, </span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>values<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>negated<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></span></span><span class="token punctuation">)</span> : <a href="-clause/index.html">Clause</a><span class="token operator">&lt;</span><a href="-among/index.html">T</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A field equal to one of some values.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1857666385%2FClasslikes%2F-238253360" anchor-label="AnyOf" id="1857666385%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-any-of/index.html"><span>Any</span><wbr><span><span>Of</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1857666385%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-any-of/index.html">AnyOf</a><span class="token operator">&lt;</span><a href="-any-of/index.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>options<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="-any-of/index.html">T</a><span class="token operator">&gt;</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span> : <a href="-clause/index.html">Clause</a><span class="token operator">&lt;</span><a href="-any-of/index.html">T</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Any one of several filters.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="988110175%2FClasslikes%2F-238253360" anchor-label="Clause" id="988110175%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-clause/index.html"><span><span>Clause</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="988110175%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-clause/index.html">Clause</a><span class="token operator">&lt;</span><a href="-clause/index.html">T</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">One condition of a Where.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1386208608%2FClasslikes%2F-238253360" anchor-label="Containing" id="-1386208608%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-containing/index.html"><span><span>Containing</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1386208608%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-containing/index.html">Containing</a><span class="token operator">&lt;</span><a href="-containing/index.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>field<span class="token operator">: </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="-containing/index.html">T</a><span class="token punctuation">, </span><span class="token keyword">out </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>text<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span> : <a href="-clause/index.html">Clause</a><span class="token operator">&lt;</span><a href="-containing/index.html">T</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A string field containing some text.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1349024088%2FClasslikes%2F-238253360" anchor-label="Cursor" id="1349024088%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-cursor/index.html"><span><span>Cursor</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1349024088%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-cursor/index.html">Cursor</a> : <span data-unresolved-link="dev.forkhandles.values/AbstractValue///PointingToDeclaration/">AbstractValue</span><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Where the next page of rows starts.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-135611001%2FClasslikes%2F-238253360" anchor-label="Directory" id="-135611001%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-directory/index.html"><span><span>Directory</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-135611001%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-directory/index.html">Directory</a><span class="token operator">&lt;</span><a href="-directory/index.html">T</a><span class="token operator"> : </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="../org.http4k.fanbelt.tenancy/-tenant-id/index.html">TenantId</a><span class="token operator">&gt;</span><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">A table keyed by tenant, read across every tenant, a page at a time.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-356237503%2FClasslikes%2F-238253360" anchor-label="DocumentSql" id="-356237503%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-document-sql/index.html"><span>Document</span><wbr><span><span>Sql</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-356237503%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-document-sql/index.html">DocumentSql</a></div><div class="brief "><p class="paragraph">How one SQL database reads and writes documents, as SQL templates in which <code class="lang-kotlin">{0}</code> stands for an expression the database backend supplies.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1517070388%2FClasslikes%2F-238253360" anchor-label="DocumentStorage" id="1517070388%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-document-storage/index.html"><span>Document</span><wbr><span><span>Storage</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1517070388%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-document-storage/index.html">DocumentStorage</a></div><div class="brief "><p class="paragraph">A database of tenant documents.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1303465242%2FClasslikes%2F-238253360" anchor-label="Field" id="1303465242%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-field/index.html"><span><span>Field</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1303465242%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="-field/index.html">T</a><span class="token punctuation">, </span><a href="-field/index.html">V</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">A path to a field of a stored document.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1561774918%2FClasslikes%2F-238253360" anchor-label="GlobalTables" id="1561774918%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-global-tables/index.html"><span>Global</span><wbr><span><span>Tables</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1561774918%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-global-tables/index.html">GlobalTables</a></div><div class="brief "><p class="paragraph">Tables across every tenant.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="297943347%2FClasslikes%2F-238253360" anchor-label="Identified" id="297943347%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-identified/index.html"><span><span>Identified</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="297943347%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="-identified/index.html">ID</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">A stored document with an id.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1963252880%2FClasslikes%2F-238253360" anchor-label="InProcessLocks" id="-1963252880%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-in-process-locks/index.html"><span>In</span><wbr><span>Process</span><wbr><span><span>Locks</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1963252880%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-in-process-locks/index.html">InProcessLocks</a> : <a href="-locks/index.html">Locks</a></div><div class="brief "><p class="paragraph">Locks held in this process.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1489347514%2FClasslikes%2F-238253360" anchor-label="Isolation" id="-1489347514%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-isolation/index.html"><span><span>Isolation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1489347514%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-isolation/index.html">Isolation</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-isolation/index.html">Isolation</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">How much a SQL transaction sees of others running beside it. <a href="-isolation/jdbc.html">jdbc</a> is the level as <code class="lang-kotlin">java.sql.Connection</code> names it.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-200910496%2FClasslikes%2F-238253360" anchor-label="LockKey" id="-200910496%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lock-key/index.html"><span>Lock</span><wbr><span><span>Key</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-200910496%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-lock-key/index.html">LockKey</a> : <span data-unresolved-link="dev.forkhandles.values/AbstractValue///PointingToDeclaration/">AbstractValue</span><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">What a write acts on within its tenant.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1618008389%2FClasslikes%2F-238253360" anchor-label="LockReleaseFailed" id="-1618008389%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lock-release-failed/index.html"><span>Lock</span><wbr><span>Release</span><wbr><span><span>Failed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1618008389%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-lock-release-failed/index.html">LockReleaseFailed</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>name<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>cause<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a></span></span><span class="token punctuation">)</span> : <a href="../org.http4k.fanbelt.events/-fanbelt-failure/index.html">FanbeltFailure</a></div><div class="brief "><p class="paragraph">Releasing a lock shared across nodes failed, so it stays held until its session closes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1248161068%2FClasslikes%2F-238253360" anchor-label="Locks" id="1248161068%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-locks/index.html"><span><span>Locks</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1248161068%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-locks/index.html">Locks</a></div><div class="brief "><p class="paragraph">Locks shared by every node.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1324297485%2FClasslikes%2F-238253360" anchor-label="LockSessionReopened" id="1324297485%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lock-session-reopened/index.html"><span>Lock</span><wbr><span>Session</span><wbr><span><span>Reopened</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1324297485%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-lock-session-reopened/index.html">LockSessionReopened</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>cause<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a></span></span><span class="token punctuation">)</span> : <a href="../org.http4k.fanbelt.events/-fanbelt-failure/index.html">FanbeltFailure</a></div><div class="brief "><p class="paragraph">The session that holds the locks shared across nodes dropped, and was opened again.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1600941382%2FClasslikes%2F-238253360" anchor-label="Order" id="1600941382%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-order/index.html"><span><span>Order</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1600941382%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><span class="token keyword">in </span><a href="-order/index.html">T</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">How a page of rows is ordered.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1709667895%2FClasslikes%2F-238253360" anchor-label="Range" id="1709667895%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-range/index.html"><span><span>Range</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1709667895%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-range/index.html">Range</a><span class="token operator">&lt;</span><a href="-range/index.html">T</a><span class="token operator">&gt;</span> : <a href="-clause/index.html">Clause</a><span class="token operator">&lt;</span><a href="-range/index.html">T</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A field above or below a bound.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1949327499%2FClasslikes%2F-238253360" anchor-label="Rows" id="-1949327499%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-rows/index.html"><span><span>Rows</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1949327499%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-rows/index.html">Rows</a><span class="token operator">&lt;</span><a href="-rows/index.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>items<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="-rows/index.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>next<span class="token operator">: </span><a href="-cursor/index.html">Cursor</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-iterable/index.html">Iterable</a><span class="token operator">&lt;</span><a href="-rows/index.html">T</a><span class="token operator">&gt; </span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1478348476%2FClasslikes%2F-238253360" anchor-label="SessionLocks" id="1478348476%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-session-locks/index.html"><span>Session</span><wbr><span><span>Locks</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1478348476%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="-session-locks/index.html">SessionLocks</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">connect<span class="token operator">: </span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html">Connection</a><span class="token punctuation">, </span></span><span class="parameter ">events<span class="token operator">: </span><a href="../../http4k-core/org.http4k.events/-events/index.html">Events</a></span></span><span class="token punctuation">)</span> : <a href="-locks/index.html">Locks</a></div><div class="brief "><p class="paragraph">Locks shared by every node on one SQL database. A node holds them all on one session connection, opened again if it drops; the database says how a session takes and releases one.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1634212546%2FClasslikes%2F-238253360" anchor-label="SqlAccess" id="1634212546%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sql-access/index.html"><span>Sql</span><wbr><span><span>Access</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1634212546%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-sql-access/index.html">SqlAccess</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-sql-access/index.html">SqlAccess</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Whether a SQL transaction reads or writes, and so its isolation.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="270150987%2FClasslikes%2F-238253360" anchor-label="SqlDatabase" id="270150987%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sql-database/index.html"><span>Sql</span><wbr><span><span>Database</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="270150987%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sql-database/index.html">SqlDatabase</a></div><div class="brief "><p class="paragraph">The SQL database an app's data lives in.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1150078748%2FClasslikes%2F-238253360" anchor-label="SqlDocuments" id="-1150078748%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sql-documents/index.html"><span>Sql</span><wbr><span><span>Documents</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1150078748%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sql-documents/index.html">SqlDocuments</a></div><div class="brief "><p class="paragraph">One SQL library's queries on one document table.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="927859937%2FClasslikes%2F-238253360" anchor-label="SqlTables" id="927859937%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sql-tables/index.html"><span>Sql</span><wbr><span><span>Tables</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="927859937%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-sql-tables/index.html">SqlTables</a> : <a href="-tables/index.html">Tables</a></div><div class="brief "><p class="paragraph">Tables in a SQL database.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-208436621%2FClasslikes%2F-238253360" anchor-label="SqlTenants" id="-208436621%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sql-tenants/index.html"><span>Sql</span><wbr><span><span>Tenants</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-208436621%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-sql-tenants/index.html">SqlTenants</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">json<span class="token operator">: </span><a href="../../http4k-format-core/org.http4k.format/-auto-marshalling/index.html">AutoMarshalling</a><span class="token punctuation">, </span></span><span class="parameter ">database<span class="token operator">: </span><a href="-sql-database/index.html">SqlDatabase</a><span class="token punctuation">, </span></span><span class="parameter ">access<span class="token operator">: </span><a href="-sql-access/index.html">SqlAccess</a><span class="token punctuation">, </span></span><span class="parameter ">connection<span class="token operator">: </span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html">Connection</a><span class="token punctuation">, </span></span><span class="parameter ">documents<span class="token operator">: </span><span class="token punctuation">(</span><a href="-table-name/index.html">TableName</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="-sql-documents/index.html">SqlDocuments</a></span></span><span class="token punctuation">)</span> : <a href="-tenants/index.html">Tenants</a></div><div class="brief "><p class="paragraph">The tenants in one attempt at a SQL transaction, for a SQL library's document storage: each table's queries come from <a href="../../http4k-fanbelt/org.http4k.fanbelt.store/-sql-tenants/documents.html">documents</a>. Build one for each attempt, and run it with <a href="-sql-tenants/attempt.html">attempt</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1288247830%2FClasslikes%2F-238253360" anchor-label="StorageConnectionDiscarded" id="-1288247830%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-storage-connection-discarded/index.html"><span>Storage</span><wbr><span>Connection</span><wbr><span><span>Discarded</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1288247830%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-storage-connection-discarded/index.html">StorageConnectionDiscarded</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>cause<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a></span></span><span class="token punctuation">)</span> : <a href="../org.http4k.fanbelt.events/-fanbelt-failure/index.html">FanbeltFailure</a></div><div class="brief "><p class="paragraph">Storage dropped a connection from its pool: clearing its tenant or closing it failed when a transaction ended.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1007274182%2FClasslikes%2F-238253360" anchor-label="Table" id="1007274182%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-table/index.html"><span><span>Table</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1007274182%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-table/index.html">Table</a><span class="token operator">&lt;</span><a href="-table/index.html">ID</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="-table/index.html">T</a><span class="token operator"> : </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="-table/index.html">ID</a><span class="token operator">&gt;</span><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">A document table for one tenant.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1526844923%2FClasslikes%2F-238253360" anchor-label="TableName" id="1526844923%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-table-name/index.html"><span>Table</span><wbr><span><span>Name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1526844923%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-table-name/index.html">TableName</a> : <span data-unresolved-link="dev.forkhandles.values/AbstractValue///PointingToDeclaration/">AbstractValue</span><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">The name of a table, which the app's migrations create.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1079610665%2FClasslikes%2F-238253360" anchor-label="Tables" id="1079610665%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tables/index.html"><span><span>Tables</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1079610665%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-tables/index.html">Tables</a></div><div class="brief "><p class="paragraph">One tenant's tables within a transaction.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1294582494%2FClasslikes%2F-238253360" anchor-label="TenantClaim" id="-1294582494%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tenant-claim/index.html"><span>Tenant</span><wbr><span><span>Claim</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1294582494%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-tenant-claim/index.html">TenantClaim</a></div><div class="brief "><p class="paragraph">How a transaction takes each tenant it touches.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="620420486%2FClasslikes%2F-238253360" anchor-label="TenantConnection" id="620420486%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tenant-connection/index.html"><span>Tenant</span><wbr><span><span>Connection</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="620420486%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-tenant-connection/index.html">TenantConnection</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>tenant<span class="token operator">: </span><a href="../org.http4k.fanbelt.tenancy/-tenant-id/index.html">TenantId</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>connection<span class="token operator">: </span><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html">Connection</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">The transaction's JDBC connection and its tenant.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="545081813%2FClasslikes%2F-238253360" anchor-label="TenantNotFound" id="545081813%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tenant-not-found/index.html"><span>Tenant</span><wbr><span>Not</span><wbr><span><span>Found</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="545081813%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-tenant-not-found/index.html">TenantNotFound</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>tenant<span class="token operator">: </span><a href="../org.http4k.fanbelt.tenancy/-tenant-id/index.html">TenantId</a></span></span><span class="token punctuation">)</span> : <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/RuntimeException.html">RuntimeException</a></div><div class="brief "><p class="paragraph">A write gave a row to a tenant that doesn't exist.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="200868651%2FClasslikes%2F-238253360" anchor-label="Tenants" id="200868651%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tenants/index.html"><span><span>Tenants</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="200868651%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-tenants/index.html">Tenants</a></div><div class="brief "><p class="paragraph">The tenants in a transaction.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1986492979%2FClasslikes%2F-238253360" anchor-label="Where" id="-1986492979%2FClasslikes%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-where/index.html"><span><span>Where</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1986492979%2FClasslikes%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="-where/index.html">T</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">A filter on stored documents.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1971479719%2FFunctions%2F-238253360" anchor-label="ascending" id="1971479719%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ascending.html"><span><span>ascending</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1971479719%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"ascendingComparableValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="ascending.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="ascending.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="ascending.html">P</a><span class="token operator">&gt;</span>, <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><a href="ascending.html">V</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="ascending.html"><span class="token function">ascending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><a href="ascending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"ascendingValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="ascending.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="ascending.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="ascending.html">P</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="ascending.html"><span class="token function">ascending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><a href="ascending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="ascending.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="ascending.html"><span class="token function">ascending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token punctuation">, </span><a href="ascending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="ascending.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2135795350%2FFunctions%2F-238253360" anchor-label="between" id="-2135795350%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="between.html"><span><span>between</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2135795350%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"betweenComparableValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="between.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="between.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="between.html">P</a><span class="token operator">&gt;</span>, <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><a href="between.html">V</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><a href="between.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="between.html"><span class="token function">between</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">low<span class="token operator">: </span><a href="between.html">V</a><span class="token punctuation">, </span></span><span class="parameter ">high<span class="token operator">: </span><a href="between.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"betweenValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="between.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="between.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="between.html">P</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><a href="between.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="between.html"><span class="token function">between</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">low<span class="token operator">: </span><a href="between.html">V</a><span class="token punctuation">, </span></span><span class="parameter ">high<span class="token operator">: </span><a href="between.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="between.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token punctuation">, </span><a href="between.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="between.html"><span class="token function">between</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">low<span class="token operator">: </span><a href="between.html">V</a><span class="token punctuation">, </span></span><span class="parameter ">high<span class="token operator">: </span><a href="between.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="between.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1483689739%2FFunctions%2F-238253360" anchor-label="checkPage" id="1483689739%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="check-page.html"><span>check</span><wbr><span><span>Page</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1483689739%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="check-page.html"><span class="token function">checkPage</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">after<span class="token operator">: </span><a href="-cursor/index.html">Cursor</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter ">limit<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">For a Table's page: refuses a limit below 1, and a cursor on a page ordered by a field.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1431103062%2FFunctions%2F-238253360" anchor-label="contains" id="1431103062%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="contains.html"><span><span>contains</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1431103062%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"containsValueProperty"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><a href="contains.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><a href="contains.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="contains.html"><span class="token function">contains</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">text<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span>receiver<span class="token operator">: </span><a href="contains.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="contains.html"><span class="token function">contains</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">text<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span>receiver<span class="token operator">: </span><a href="contains.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"containsValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><a href="contains.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><span class="token keyword">out </span><a href="contains.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="contains.html"><span class="token function">contains</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">text<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token operator">&gt; </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token punctuation">, </span><span class="token keyword">out </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="contains.html"><span class="token function">contains</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">text<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="contains.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2003287259%2FFunctions%2F-238253360" anchor-label="descending" id="-2003287259%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="descending.html"><span><span>descending</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2003287259%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"descendingComparableValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="descending.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="descending.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="descending.html">P</a><span class="token operator">&gt;</span>, <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><a href="descending.html">V</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="descending.html"><span class="token function">descending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><a href="descending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"descendingValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="descending.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="descending.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="descending.html">P</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="descending.html"><span class="token function">descending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><a href="descending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="descending.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="descending.html"><span class="token function">descending</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">field<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token punctuation">, </span><a href="descending.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="descending.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1424803458%2FFunctions%2F-238253360" anchor-label="div" id="1424803458%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="div.html"><span><span>div</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1424803458%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">operator </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="div.html">T</a><span class="token punctuation">, </span><a href="div.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="div.html">W</a><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="div.html">T</a><span class="token punctuation">, </span><a href="div.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="div.html"><span class="token function">div</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">next<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="div.html">V</a><span class="token punctuation">, </span><a href="div.html">W</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="div.html">T</a><span class="token punctuation">, </span><a href="div.html">W</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1991565667%2FFunctions%2F-238253360" anchor-label="eq" id="1991565667%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="eq.html"><span><span>eq</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1991565667%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="eq.html">T</a><span class="token punctuation">, </span><a href="eq.html">V</a><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="eq.html">T</a><span class="token punctuation">, </span><a href="eq.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="eq.html"><span class="token function">eq</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="eq.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span>receiver<span class="token operator">: </span><a href="eq.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="eq.html">T</a><span class="token punctuation">, </span><a href="eq.html">V</a><span class="token operator">&gt; </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="eq.html">T</a><span class="token punctuation">, </span><a href="eq.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="eq.html"><span class="token function">eq</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="eq.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="eq.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1793244642%2FFunctions%2F-238253360" anchor-label="everything" id="-1793244642%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="everything.html"><span><span>everything</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1793244642%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="everything.html">T</a><span class="token operator">&gt; </span><a href="everything.html"><span class="token function">everything</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="everything.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1087666418%2FFunctions%2F-238253360" anchor-label="first" id="-1087666418%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="first.html"><span><span>first</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1087666418%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="first.html">ID</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="first.html">T</a><span class="token operator"> : </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="first.html">ID</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="-table/index.html">Table</a><span class="token operator">&lt;</span><a href="first.html">ID</a><span class="token punctuation">, </span><a href="first.html">T</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="first.html"><span class="token function">first</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">where<span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="first.html">T</a><span class="token operator">&gt;</span><span class="token operator"> = </span>everything()<span class="token punctuation">, </span></span><span class="parameter ">order<span class="token operator">: </span><a href="-order/index.html">Order</a><span class="token operator">&lt;</span><a href="first.html">T</a><span class="token operator">&gt;</span><span class="token operator"> = </span>Oldest</span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="first.html">T</a><span class="token operator">?</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1352222666%2FFunctions%2F-238253360" anchor-label="gt" id="-1352222666%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="gt.html"><span><span>gt</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1352222666%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"gtComparableValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="gt.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="gt.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="gt.html">P</a><span class="token operator">&gt;</span>, <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><a href="gt.html">V</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><a href="gt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="gt.html"><span class="token function">gt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="gt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"gtValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="gt.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="gt.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="gt.html">P</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><a href="gt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="gt.html"><span class="token function">gt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="gt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="gt.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token punctuation">, </span><a href="gt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="gt.html"><span class="token function">gt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="gt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="gt.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="596247443%2FFunctions%2F-238253360" anchor-label="invoke" id="596247443%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="invoke.html"><span><span>invoke</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="596247443%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">inline operator </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="invoke.html">ID</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="invoke.html">T</a><span class="token operator"> : </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="invoke.html">ID</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="-tables/index.html">Tables</a><span class="token punctuation">.</span><a href="invoke.html"><span class="token function">invoke</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">name<span class="token operator">: </span><a href="-table-name/index.html">TableName</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-table/index.html">Table</a><span class="token operator">&lt;</span><a href="invoke.html">ID</a><span class="token punctuation">, </span><a href="invoke.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="514429083%2FFunctions%2F-238253360" anchor-label="lt" id="514429083%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="lt.html"><span><span>lt</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="514429083%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"ltComparableValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="lt.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="lt.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="lt.html">P</a><span class="token operator">&gt;</span>, <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><a href="lt.html">V</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><a href="lt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="lt.html"><span class="token function">lt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="lt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-name/index.html"><span class="token annotation builtin">JvmName</span></a><span class="token punctuation">(</span><span>name<span class="token operator"> = </span><span class="breakable-word"><span class="token string">"ltValue"</span></span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="lt.html">P</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="lt.html">V</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><a href="lt.html">P</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><a href="lt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="lt.html"><span class="token function">lt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="lt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix inline </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><span class="token keyword">reified </span><a href="lt.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-comparable/index.html">Comparable</a><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token punctuation">, </span><a href="lt.html">V</a><span class="token operator">?</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="lt.html"><span class="token function">lt</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="lt.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="lt.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-351466717%2FFunctions%2F-238253360" anchor-label="neq" id="-351466717%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="neq.html"><span><span>neq</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-351466717%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="neq.html">T</a><span class="token punctuation">, </span><a href="neq.html">V</a><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="neq.html">T</a><span class="token punctuation">, </span><a href="neq.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="neq.html"><span class="token function">neq</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="neq.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span>receiver<span class="token operator">: </span><a href="neq.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="neq.html">T</a><span class="token punctuation">, </span><a href="neq.html">V</a><span class="token operator">&gt; </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="neq.html">T</a><span class="token punctuation">, </span><a href="neq.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="neq.html"><span class="token function">neq</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="neq.html">V</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="neq.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1276115591%2FFunctions%2F-238253360" anchor-label="oneOf" id="1276115591%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="one-of.html"><span>one</span><wbr><span><span>Of</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1276115591%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="one-of.html">T</a><span class="token punctuation">, </span><a href="one-of.html">V</a><span class="token operator">&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.reflect/-k-property1/index.html">KProperty1</a><span class="token operator">&lt;</span><a href="one-of.html">T</a><span class="token punctuation">, </span><a href="one-of.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="one-of.html"><span class="token function">oneOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">values<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-collection/index.html">Collection</a><span class="token operator">&lt;</span><a href="one-of.html">V</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span>receiver<span class="token operator">: </span><a href="one-of.html">T</a><span class="token operator">&gt;</span></div><div class="symbol monospace"><span class="token keyword">infix </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="one-of.html">T</a><span class="token punctuation">, </span><a href="one-of.html">V</a><span class="token operator">&gt; </span><a href="-field/index.html">Field</a><span class="token operator">&lt;</span><a href="one-of.html">T</a><span class="token punctuation">, </span><a href="one-of.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="one-of.html"><span class="token function">oneOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">values<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-collection/index.html">Collection</a><span class="token operator">&lt;</span><a href="one-of.html">V</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-where/index.html">Where</a><span class="token operator">&lt;</span><a href="one-of.html">T</a><span class="token operator">&gt;</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-483572948%2FFunctions%2F-238253360" anchor-label="pageOf" id="-483572948%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="page-of.html"><span>page</span><wbr><span><span>Of</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-483572948%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="page-of.html">S</a><span class="token punctuation">, </span><a href="page-of.html">T</a><span class="token operator">&gt; </span><a href="page-of.html"><span class="token function">pageOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">fetched<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="page-of.html">S</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">limit<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token punctuation">, </span></span><span class="parameter ">seq<span class="token operator">: </span><span class="token punctuation">(</span><a href="page-of.html">S</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">row<span class="token operator">: </span><span class="token punctuation">(</span><a href="page-of.html">S</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="page-of.html">T</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-rows/index.html">Rows</a><span class="token operator">&lt;</span><a href="page-of.html">T</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">For a Table's page in sequence order: takes up to the limit, and a row past it means there's a next page.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1361777308%2FFunctions%2F-238253360" anchor-label="release" id="1361777308%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="release.html"><span><span>release</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1361777308%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-sql-database/index.html">SqlDatabase</a><span class="token punctuation">.</span><a href="release.html"><span class="token function">release</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">connection<span class="token operator">: </span><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.sql/java/sql/Connection.html">Connection</a><span class="token punctuation">, </span></span><span class="parameter ">events<span class="token operator">: </span><a href="../../http4k-core/org.http4k.events/-events/index.html">Events</a><span class="token punctuation">, </span></span><span class="parameter ">close<span class="token operator">: </span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">For a database backend, when a transaction ends: clears the tenant and closes the connection. A connection whose tenant can't be cleared is aborted, so its pool discards it. The first failure is reported as <a href="-storage-connection-discarded/index.html">StorageConnectionDiscarded</a>, then thrown.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1285016163%2FFunctions%2F-238253360" anchor-label="sameId" id="1285016163%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="same-id.html"><span>same</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1285016163%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="same-id.html">ID</a><span class="token operator"> : </span><span data-unresolved-link="dev.forkhandles.values/Value///PointingToDeclaration/">Value</span><span class="token operator">&lt;</span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">, </span><a href="same-id.html">T</a><span class="token operator"> : </span><a href="-identified/index.html">Identified</a><span class="token operator">&lt;</span><a href="same-id.html">ID</a><span class="token operator">&gt;</span><span class="token operator">&gt; </span><a href="same-id.html">T</a><span class="token punctuation">.</span><a href="same-id.html"><span class="token function">sameId</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">id<span class="token operator">: </span><a href="same-id.html">ID</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="same-id.html">T</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1292711344%2FFunctions%2F-238253360" anchor-label="sql" id="1292711344%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="sql.html"><span><span>sql</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1292711344%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="sql.html">R</a><span class="token operator">&gt; </span><a href="-tables/index.html">Tables</a><span class="token punctuation">.</span><a href="sql.html"><span class="token function">sql</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">block<span class="token operator">: </span><span class="token punctuation">(</span><a href="-tenant-connection/index.html">TenantConnection</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="sql.html">R</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="sql.html">R</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1248802732%2FFunctions%2F-238253360" anchor-label="tenantTable" id="1248802732%2FFunctions%2F-238253360" data-filterable-set=":http4k-fanbelt/main"></a>
+          <div class="table-row table-row_content" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":http4k-fanbelt/main" data-filterable-set=":http4k-fanbelt/main">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="tenant-table.html"><span>tenant</span><wbr><span><span>Table</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1248802732%2FFunctions%2F-238253360"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-fanbelt/main"><div class="symbol monospace"><span class="token keyword">fun </span><a href="-tenants/index.html">Tenants</a><span class="token punctuation">.</span><a href="tenant-table.html"><span class="token function">tenantTable</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-table/index.html">Table</a><span class="token operator">&lt;</span><a href="../org.http4k.fanbelt.tenancy/-tenant-id/index.html">TenantId</a><span class="token punctuation">, </span><a href="../org.http4k.fanbelt.tenancy/-tenant/index.html">Tenant</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">The table of every tenant there is.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>(c) 2026 http4k</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
