@@ -40,7 +40,7 @@
             </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
-        <div class="library-version" id="library-version">6.68.0.0-ee
+        <div class="library-version" id="library-version">6.69.0.0-ee
         </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
@@ -96,24 +96,24 @@
   <div class="breadcrumbs"><a href="../../index.html">http4k-core</a><span class="delimiter">/</span><a href="../index.html">org.http4k.filter.cookie</a><span class="delimiter">/</span><span class="current">DefaultCookieStorage</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Default</span><wbr><span>Cookie</span><wbr><span><span>Storage</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-core/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">DefaultCookieStorage</a> : <a href="../-cookie-storage/index.html">CookieStorage</a><span class="source-link-wrapper"><span class="source-link" data-element-type="source-link">(<a href="https://github.com/http4k/http4k/tree/master/core/core/src/main/kotlin/org/http4k/filter/cookie/clientCookies.kt#L66">source</a>)</span></span></div><p class="paragraph">An RFC 6265 §5.3/§5.4 compliant cookie storage that scopes cookies by effective domain, path, and scheme (Secure flag). Cookies are only sent to origins that match the domain, path, and scheme under which they were set.</p><p class="paragraph">Domain matching follows RFC 6265:</p><ul><li><p class="paragraph">Cookies without a <code class="lang-kotlin">Domain</code> attribute are host-only and are only sent to the exact host that set them.</p></li><li><p class="paragraph">Cookies with a <code class="lang-kotlin">Domain</code> attribute are sent to that domain and all of its subdomains.</p></li></ul><p class="paragraph">Path matching: a stored path of <code class="lang-kotlin">/foo</code> matches request paths <code class="lang-kotlin">/foo</code>, <code class="lang-kotlin">/foo/bar</code>, etc.</p><p class="paragraph">Secure flag: cookies with <code class="lang-kotlin">secure = true</code> are only sent to <code class="lang-kotlin">https</code> origins.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-core/main"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">DefaultCookieStorage</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cookieDomains<span class="token operator">: </span><a href="../-cookie-domains/index.html">CookieDomains</a></span></span><span class="token punctuation">)</span> : <a href="../-cookie-storage/index.html">CookieStorage</a><span class="source-link-wrapper"><span class="source-link" data-element-type="source-link">(<a href="https://github.com/http4k/http4k/tree/master/core/core/src/main/kotlin/org/http4k/filter/cookie/clientCookies.kt#L68">source</a>)</span></span></div><p class="paragraph">An RFC 6265 §5.3/§5.4 compliant cookie storage that scopes cookies by effective domain, path, and scheme (Secure flag). Cookies are only sent to origins that match the domain, path, and scheme under which they were set.</p><p class="paragraph">Domain matching follows RFC 6265:</p><ul><li><p class="paragraph">Cookies without a <code class="lang-kotlin">Domain</code> attribute are host-only and are only sent to the exact host that set them.</p></li><li><p class="paragraph">Cookies with a <code class="lang-kotlin">Domain</code> attribute are sent to that domain and all of its subdomains, as far as the <a href="../-cookie-domains/index.html">CookieDomains</a> allows. Only <a href="../-cookie-domains/-companion/-public-suffixes.html">CookieDomains.PublicSuffixes</a> with a complete Public Suffix List lookup follows RFC 6265 §5.3 exactly.</p></li></ul><p class="paragraph">Path matching: a stored path of <code class="lang-kotlin">/foo</code> matches request paths <code class="lang-kotlin">/foo</code>, <code class="lang-kotlin">/foo/bar</code>, etc.</p><p class="paragraph">Secure flag: cookies with <code class="lang-kotlin">secure = true</code> are only sent to <code class="lang-kotlin">https</code> origins.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
     <div class="tabs-section-body">
       <div data-togglable="CONSTRUCTOR">
         <h2 class="tableheader">Constructors</h2>
-        <div class="table"><a data-name="-1998415224%2FConstructors%2F-740847589" anchor-label="DefaultCookieStorage" id="-1998415224%2FConstructors%2F-740847589" data-filterable-set=":http4k-core/main"></a>
+        <div class="table"><a data-name="-994055626%2FConstructors%2F-740847589" anchor-label="DefaultCookieStorage" id="-994055626%2FConstructors%2F-740847589" data-filterable-set=":http4k-core/main"></a>
           <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":http4k-core/main" data-filterable-set=":http4k-core/main">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
                   <div><a href="-default-cookie-storage.html"><span>Default</span><wbr><span>Cookie</span><wbr><span><span>Storage</span></span></a></div>
-<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1998415224%2FConstructors%2F-740847589"></span>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-994055626%2FConstructors%2F-740847589"></span>
                     <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-core/main"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":http4k-core/main"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">cookieDomains<span class="token operator">: </span><a href="../-cookie-domains/index.html">CookieDomains</a></span></span><span class="token punctuation">)</span></div></div></div>
                 </div>
               </div>
             </div>
